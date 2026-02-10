@@ -1,0 +1,20 @@
+[package]
+name = "gguf-parser"
+version = "0.1.0"
+edition = "2021"
+description = "A GGUF model file parser and inspector for LLMKube"
+
+# Library crate (used by tests and as a dependency)
+[lib]
+name = "gguf_parser"
+path = "src/lib.rs"
+
+# CLI binary
+[[bin]]
+name = "gguf-inspect"
+path = "src/main.rs"
+
+[dependencies]
+thiserror = "1"
+clap = { version = "4", features = ["derive"] }
+byteorder = "1"
